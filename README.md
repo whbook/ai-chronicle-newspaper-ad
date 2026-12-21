@@ -25,11 +25,11 @@
 | `广告文案.md` | 当前全部广告文案 |
 | `assets/reader.png` | 机器人主图 |
 | `assets/river.jpg`、`assets/wave.png` | 山水与水纹 |
-| `assets/serif.woff2`、`assets/sans.woff2` | 本地宋体、黑体子集 |
+| `assets/serif.woff2`、`assets/sans.woff2` | 标题用宋体、黑体子集 |
 | `assets/website.svg` | 项目二维码 |
 | `assets/OFL.txt` | 字体授权说明 |
 
-字体为 Noto Serif SC 与 Noto Sans SC，按 SIL Open Font License 1.1 使用。
+标题字体为 Noto Serif SC，按 SIL Open Font License 1.1 使用。正文使用本机中易宋体（SimSun）。
 
 ## 本地预览
 
@@ -45,4 +45,4 @@ python -m http.server 8742 --bind 127.0.0.1
 
 ## 修改文案
 
-直接编辑 `index.html` 中的对应文字。若新增了本地字体子集未包含的汉字，需要重新生成 `assets/serif.woff2` 和 `assets/sans.woff2`，否则新字可能无法按设计字体显示。
+直接编辑 `index.html` 中的对应文字。若新增了标题字体子集未包含的汉字，需要重新生成 `assets/serif.woff2`，否则新字可能无法按设计字体显示。正文依赖本机已安装的中易宋体。
